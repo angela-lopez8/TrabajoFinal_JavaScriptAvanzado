@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css">
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+     <header>
+        <figure>
+           <img src="../imagenes/Aesop_logo_2013.svg.png" alt="logo">
+        </figure>
+        <nav class="menu">
+        <a href="../index.html">Inicio</a>
+        <a href="../views/galeria.html">Galería</a>
+        <a href="../views/presupuesto.html">Presupuesto</a>
+        <a href="views/contacto.html" class="active">Contacto</a>
+    </nav>
+    </header>
+       <div class="cabecera">
+        <img src="../imagenes/header.png" alt="header" width="2646" height="488"></div>
+    <div class="tituloinfo">
+        <h1>Sobre nosotros</h1>
+            <p>Ofrecemos productos para el cuidado del cara, el cabello y el cuerpo, creados con el máximo rigor para que destaquen por su eficacia y placer sensorial.
+               <br>Aesop nació en 1987, nuestra sede se encuentra en Melbourne y tenemos oficinas y tiendas a lo largo y ancho del mundo.
+            </p>
+    </div>
+
+    <div class="titulocontactocliente">
+        <h1>Contacto</h1>
+            <div class="form"> 
+ <div class="fila1">
+    <input type="text" id="nombre" placeholder="Nombre" required></div>
+<div class="fila2">
+  <input type="text" id="apellidos" placeholder="Apellidos" required></div>
+
+<div class="fila3">
+  <input type="tel" id="telefono" placeholder="Teléfono" required>  
+</div>
+<div class="fila4"> 
+  <input type="email" id="email" placeholder="Email" required>
+ </div>
+ <input type="submit" value="Enviar">
+</div>
+</div>
+    <div class="mapa">
+        <h1>¿Dónde encontrarnos?</h1>
+    </div>
+
+<div id="map">
+
+</div>
+  <footer>   
+  <div class="footer">
+    
+    <div class="columna1">
+      <h2>Redes sociales</h2>
+      <hr>
+
+      <div class="redes">
+        <p>
+          <a href="https://www.instagram.com/aesop">
+            Instagram↗ 
+            <img src="../imagenes/insta.png" alt="insta" height="348" width="348">
+          </a>
+        </p>
+        <p>
+          <a href="https://es.pinterest.com/aesop/">
+            Pinterest↗
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="columna2">
+      <h3>Acerca de</h3>
+      <hr>
+      <p><a href="views/contacto.html">Historia</a></p>
+      <p><a href="views/aviso.html">Aviso legal</a></p>
+    </div>
+     <div class="columna3">
+      <h3>¿Donde encontrarnos?</h3>
+      <hr>
+      <p>
+        <a href="views/mapa.html">
+            Melbourne-Lonsdale Street
+        </a>
+      </p>
+    </div>
+  </div> 
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+<script src="../js/js.js"></script>
+</body>
+</html>

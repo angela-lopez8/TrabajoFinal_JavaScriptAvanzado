@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<noticias>
+    <ficha>
+        <nombre>Nuevo sérum de manos</nombre>
+        <datos>
+            <texto>Descubre nuestra última innovación para el cuidado de la piel.</texto>
+            <ciudad>Melbourne</ciudad>
+            <año>2026</año>
+        </datos>
+    </ficha>
+
+    <ficha>
+        <nombre>Aesop expande tiendas</nombre>
+        <datos>
+            <texto>Abrimos nuevas ubicaciones en Europa este año.</texto>
+            <ciudad>Badajoz</ciudad>
+            <año>2026</año>
+        </datos>
+    </ficha>
+</noticias>

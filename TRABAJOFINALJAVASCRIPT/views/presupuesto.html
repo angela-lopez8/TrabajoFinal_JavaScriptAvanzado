@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presupuesto</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+  <header>
+    <figure>
+      <img src="../imagenes/Aesop_logo_2013.svg.png" alt="logo">
+    </figure>
+    <nav class="menu">
+      <a href="../index.html">Inicio</a>
+      <a href="../views/galeria.html">Galería</a>
+      <a href="views/presupuesto.html" class="active">Presupuesto</a>
+      <a href="../views/contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <div class="cabecera">
+    <img src="../imagenes/header.png" alt="header" height="488" width="2646">
+  </div>
+  <h1 id="titulo">Solicita tu presupuesto</h1>
+  <div class="titulocontacto">
+    <h1>
+      Datos de contacto
+    </h1>
+  </div>
+  <form>
+    <div id="form">
+      <div class="fila1">
+        <input type="text" id="nombre" placeholder="Nombre" title="Introduce solo letras">
+      </div>   
+      <div class="fila2">
+        <input type="text" id="apellidos" placeholder="Apellidos" title="Introduce solo letras">
+      </div>
+
+      <div class="fila3">
+        <input type="text" id="telefono" placeholder="Teléfono" title="Introduce solo números">
+      </div>
+      <div class="fila4">
+        <input type="email" id="email" placeholder="Email" title="Introduce un email válido">
+      </div>   
+      
+      
+    </div>   
+    <div class="titulopresupuesto">
+      <h1>
+        Presupuesto
+      </h1>
+    </div>
+
+    <label>Producto</label>
+    <select id="producto">
+      <option value="30">desde 30€</option>
+      <option value="80">desde 80€</option>
+      <option value="100">desde 100€</option>
+      <option value="200">desde 200€</option>
+    </select>
+
+    <label>Plazo(días)</label>
+    <input type="number" id="plazo">
+
+    <label>Extras</label>
+    <input type="checkbox" class="extras" value="7"> Envío rápido
+    <input type="checkbox" class="extras" value="15">Personalización
+
+     <div class="titulopresupuesto">
+      <h1>
+        Presupuesto estimado
+      </h1>
+      <div class="resultado">
+      Total: <span id="presupuesto">0€</span>
+    </div>
+  </div>
+
+    <div class="botones">
+      <input type="submit" name="Boton de enviar" value="ENVIAR FORMULARIO">
+      <input type="reset" name="Boton de borrado" value="BORRAR FORMULARIO">
+    </div>
+
+    <hr>
+
+    <div class="checkbox">
+    <input type="checkbox" id="privacidad">
+    He leído la política de privacidad
+
+    <span id="errorPrivacidad"></span>
+</div>
+    </form>
+ <footer>   
+  <div class="footer">
+    
+    <div class="columna1">
+      <h2>Redes sociales</h2>
+      <hr>
+
+      <div class="redes">
+        <p>
+          <a href="https://www.instagram.com/aesop">
+            Instagram↗ 
+            <img src="../imagenes/insta.png" alt="insta" height="348" width="348">
+          </a>
+        </p>
+        <p>
+          <a href="https://es.pinterest.com/aesop/">
+            Pinterest↗
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="columna2">
+      <h3>Acerca de</h3>
+      <hr>
+      <p><a href="views/contacto.html">Historia</a></p>
+      <p><a href="views/aviso.html">Aviso legal</a></p>
+    </div>
+     <div class="columna3">
+      <h3>¿Donde encontrarnos?</h3>
+      <hr>
+      <p>
+        <a href="views/mapa.html">
+            Melbourne-Lonsdale Street
+        </a>
+      </p>
+    </div>
+  </div> 
+</footer>
+  <script src="../js/js.js"></script>
+</body>
+</html>
